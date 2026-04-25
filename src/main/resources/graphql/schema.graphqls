@@ -1,0 +1,8 @@
+type Query {
+    authorsByIds(ids: [ID!]!): [Author]!
+}
+
+type Author {
+    id: ID!
+    name: String!
+}
